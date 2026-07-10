@@ -1,12 +1,27 @@
 name: nanoGPT - Minimalist GPT Training
 id: com.xamtastic.ai-research-skills.nanogpt
 uuid: 38abde4d-2d01-4012-bd7e-ae7f4a7603bf
-version: 1.0.1
+version: 1.0.2
 description: >
   Educational GPT implementation guide (~300 lines) for training and fine-tuning
   nanoGPT-style transformer models, from character-level Shakespeare on a CPU to
   reproducing GPT-2 (124M) on multi-GPU. Upgraded from a skill originally authored
   by @Orchestra-Research on GitHub.
+synopsis: |
+  An educational ~300-line guide for training and fine-tuning nanoGPT-style
+  transformer models, spanning character-level Shakespeare on a single CPU
+  up to reproducing GPT-2 (124M) across multiple GPUs -- workflows,
+  configs, and troubleshooting for karpathy/nanoGPT, not a bundled copy of
+  it.
+
+  Reach for this whenever someone wants to actually train or fine-tune a
+  small-to-mid-size GPT model hands-on, for learning purposes or for a
+  genuine small-scale training run, rather than just reading about
+  transformers in the abstract.
+
+  Preserves the original MIT license from Orchestra-Research/AI-Research-
+  SKILLs unchanged, and carries the same SYSTEM.md external-registry
+  verification as every other package in this ecosystem.
 author: Xamtastic
 authorEmail: anthony@harrisonofthenorth.com
 entry: SKILL.md
@@ -51,6 +66,10 @@ source_repo: AI-Research-SKILLs
 source_path: 01-model-architecture/nanogpt
 converted_at: "2026-07-10"
 changelog:
+  - version: 1.0.2
+    changes:
+      - "BREAKING (.aiskill spec v2.3.0): new required manifest field synopsis — a multi-paragraph, hand-authored expansion of description, feeding both README.md's opening and CARD.md's rendering"
+      - "Unified README.md: repo-root and skill/README.md had diverged since conversion (different templates); merged into one byte-identical README carrying the best content from both, and fixed stale MODEL-ARCHITECTURE-NANOGPT-1.0.0 filename/command references left over from the pre-v1.0.1 repo-naming fix"
   - version: 1.0.1
     changes:
       - "Renamed repository to AISKILL-orchestra-research_ai-research-skills-NANOGPT — the v1.0.0 name (AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT) predated the v2.2.1 spec's converted-package naming convention (lowercase origin segment, slug derived from id's last dot-segment only)"

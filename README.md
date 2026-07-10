@@ -2,9 +2,15 @@
 
 **nanoGPT - Minimalist GPT Training** — Educational GPT implementation guide (~300 lines) for training and fine-tuning nanoGPT-style transformer models, from character-level Shakespeare on a CPU to reproducing GPT-2 (124M) on multi-GPU.
 
+An educational ~300-line guide for training and fine-tuning nanoGPT-style transformer models, spanning character-level Shakespeare on a single CPU up to reproducing GPT-2 (124M) across multiple GPUs — workflows, configs, and troubleshooting for karpathy/nanoGPT, not a bundled copy of it.
+
+Reach for this whenever someone wants to actually train or fine-tune a small-to-mid-size GPT model hands-on, for learning purposes or for a genuine small-scale training run, rather than just reading about transformers in the abstract.
+
+Preserves the original MIT license from Orchestra-Research/AI-Research-SKILLs unchanged, and carries the same SYSTEM.md external-registry verification as every other package in this ecosystem.
+
 | | |
 |---|---|
-| Version | `1.0.0` |
+| Version | `1.0.2` |
 | License | `MIT` |
 | Author | Xamtastic |
 | Homepage | https://openaiskillpackage.com/ |
@@ -28,24 +34,36 @@ Educational GPT implementation guide (~300 lines) for training and fine-tuning n
 
 ## Quick Start
 
-1. Download `MODEL-ARCHITECTURE-NANOGPT-1.0.0.aiskill` from the [Releases](https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT/releases) page
-2. Give your AI agent the following prompt:
+1. Download `NANOGPT-1.0.2.aiskill` from the [Releases](https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT/releases) page
+2. Give your AI agent the skill package and a training goal, e.g.:
 
 ```
-Using the Skill Package at /path/to/MODEL-ARCHITECTURE-NANOGPT-1.0.0.aiskill,
-[describe what you want the skill to do]
+Using the Skill Package at /path/to/NANOGPT-1.0.2.aiskill,
+train a small character-level GPT on Shakespeare.
 ```
+
+---
+
+## Inputs
+
+No structured input file — text data to train/fine-tune on (path or description), plus a target config (CPU/Shakespeare vs. multi-GPU/GPT-2 scale). See `SKILL.md`'s Common Workflows section.
+
+---
+
+## Output
+
+A trained/fine-tuned model checkpoint plus sample generations, per the workflow followed (`sample.py --out_dir=...`). Training artifacts land in `out*/` directories per nanoGPT's own convention.
 
 ---
 
 ## Skill Archive Contents
 
 ```
-MODEL-ARCHITECTURE-NANOGPT-1.0.0.aiskill  (ZIP archive)
+NANOGPT-1.0.2.aiskill  (ZIP archive)
 ├── manifest.yaml          # identity & metadata
 ├── SYSTEM.md              # verification protocol (invariant)
 ├── SKILL.md               # AI entry point — workflows, configs, troubleshooting
-├── README.md              # this file (skill-level)
+├── README.md              # this file — byte-identical to the repo-root copy
 ├── CHANGELOG.md           # version history
 ├── LICENSE.txt            # MIT (original author's license, preserved)
 ├── checksums.yaml         # SHA-256 integrity hashes
@@ -96,11 +114,11 @@ python3 skill/assets/scripts/pack.py \
 
 # 6. Commit, tag, and release
 git add -A
-git commit -m "feat: MODEL-ARCHITECTURE-NANOGPT v[NEW-VERSION]"
+git commit -m "feat: NANOGPT v[NEW-VERSION]"
 git push origin main
 git tag v[NEW-VERSION]
 git push origin v[NEW-VERSION]
-gh release create v[NEW-VERSION] dist/MODEL-ARCHITECTURE-NANOGPT-[NEW-VERSION].aiskill \
+gh release create v[NEW-VERSION] dist/NANOGPT-[NEW-VERSION].aiskill \
   --title "v[NEW-VERSION]" --notes "..."
 ```
 
