@@ -1,10 +1,15 @@
-# Changelog — AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT
+# Changelog — AISKILL-orchestra-research_ai-research-skills-NANOGPT
 
 All notable changes to this repository are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 Versions follow [Semantic Versioning](https://semver.org/).
 
 ---
+
+## [1.0.1] — 2026-07-10
+
+### Fixed
+- Repository renamed from `AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT` to `AISKILL-orchestra-research_ai-research-skills-NANOGPT` — the v1.0.0 name predated the v2.2.1 spec's converted-package naming convention
 
 ## [1.0.0] — 2026-07-10
 

@@ -2,7 +2,7 @@
 
 Educational GPT implementation guide (~300 lines) for training and fine-tuning nanoGPT-style transformer models, from character-level Shakespeare on a CPU to reproducing GPT-2 (124M) on multi-GPU. Upgraded from a skill originally authored by @Orchestra-Research on GitHub.
 
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Author:** Xamtastic
 **License:** MIT
 **Package ID:** `com.xamtastic.ai-research-skills.nanogpt`

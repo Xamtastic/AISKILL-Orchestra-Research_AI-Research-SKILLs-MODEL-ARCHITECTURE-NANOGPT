@@ -6,6 +6,11 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.1] — 2026-07-10
+
+### Fixed
+- Renamed repository from `AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT` to `AISKILL-orchestra-research_ai-research-skills-NANOGPT` to conform to the v2.2.1 spec's converted-package naming convention (lowercase origin segment; slug is the `id`'s last dot-segment only, not the full source path)
+
 ## [1.0.0] — 2026-07-10
 
 ### Added

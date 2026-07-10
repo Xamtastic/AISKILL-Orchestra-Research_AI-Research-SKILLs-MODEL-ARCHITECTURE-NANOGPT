@@ -1,4 +1,4 @@
-# AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT
+# AISKILL-orchestra-research_ai-research-skills-NANOGPT
 
 **nanoGPT - Minimalist GPT Training** — Educational GPT implementation guide (~300 lines) for training and fine-tuning nanoGPT-style transformer models, from character-level Shakespeare on a CPU to reproducing GPT-2 (124M) on multi-GPU.
 
@@ -28,7 +28,7 @@ Educational GPT implementation guide (~300 lines) for training and fine-tuning n
 
 ## Quick Start
 
-1. Download `MODEL-ARCHITECTURE-NANOGPT-1.0.0.aiskill` from the [Releases](https://github.com/Xamtastic/AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT/releases) page
+1. Download `MODEL-ARCHITECTURE-NANOGPT-1.0.0.aiskill` from the [Releases](https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT/releases) page
 2. Give your AI agent the following prompt:
 
 ```
@@ -77,8 +77,8 @@ To modify and repackage this skill:
 
 ```bash
 # 1. Clone the source
-git clone https://github.com/Xamtastic/AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT.git
-cd AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT
+git clone https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT.git
+cd AISKILL-orchestra-research_ai-research-skills-NANOGPT
 
 # 2. Edit skill files in skill/
 #    - skill/SKILL.md       — execution instructions
@@ -121,4 +121,4 @@ MIT — original license from [Orchestra-Research/AI-Research-SKILLs](https://gi
 ## Contact
 
 **Xamtastic**
-For questions or issues with this conversion, open an issue on [GitHub](https://github.com/Xamtastic/AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT). For questions about the original skill content, see the [original repository](Orchestra-Research/AI-Research-SKILLs).
+For questions or issues with this conversion, open an issue on [GitHub](https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT). For questions about the original skill content, see the [original repository](Orchestra-Research/AI-Research-SKILLs).

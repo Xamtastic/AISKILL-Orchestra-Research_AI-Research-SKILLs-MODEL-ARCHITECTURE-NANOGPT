@@ -1,7 +1,7 @@
 name: nanoGPT - Minimalist GPT Training
 id: com.xamtastic.ai-research-skills.nanogpt
 uuid: 38abde4d-2d01-4012-bd7e-ae7f4a7603bf
-version: 1.0.0
+version: 1.0.1
 description: >
   Educational GPT implementation guide (~300 lines) for training and fine-tuning
   nanoGPT-style transformer models, from character-level Shakespeare on a CPU to
@@ -35,7 +35,7 @@ permissions:
       - "python sample.py *"
       - "torchrun *"
 homepage: https://openaiskillpackage.com/
-repository: https://github.com/Xamtastic/AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT
+repository: https://github.com/Xamtastic/AISKILL-orchestra-research_ai-research-skills-NANOGPT
 tags:
   - machine-learning
   - gpt
@@ -51,6 +51,9 @@ source_repo: AI-Research-SKILLs
 source_path: 01-model-architecture/nanogpt
 converted_at: "2026-07-10"
 changelog:
+  - version: 1.0.1
+    changes:
+      - "Renamed repository to AISKILL-orchestra-research_ai-research-skills-NANOGPT — the v1.0.0 name (AISKILL-Orchestra-Research_AI-Research-SKILLs-MODEL-ARCHITECTURE-NANOGPT) predated the v2.2.1 spec's converted-package naming convention (lowercase origin segment, slug derived from id's last dot-segment only)"
   - version: 1.0.0
     changes:
       - Initial conversion from Orchestra-Research/AI-Research-SKILLs (Agent Skills format) to .aiskill v2.2.0
